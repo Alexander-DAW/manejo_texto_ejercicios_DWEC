@@ -1,0 +1,13 @@
+body{
+    font-size: 16px;
+    font-family: Arial;
+    text-align: left;
+    margin: 0 auto;
+    width: 60em;
+}
+
+body.h1 {
+    font-size: 18px;
+    font-style: oblique;
+}
+
